@@ -1,0 +1,1 @@
+## Being patient is the key to the success of my life right now. Acknowledge negative thoughts and move forwards. Any kind of arguments with anyone is injurious to my physical and mental health
